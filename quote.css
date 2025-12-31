@@ -1,0 +1,110 @@
+.patrick-hand-regular {
+  font-family: "Patrick Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.container {
+  width: 100%;
+  margin: 0 auto;
+  max-width: 1440px;
+  min-height: 100vh;
+  /* background-color:  #7b8f93; */
+  background: linear-gradient(135deg, #344649, #7d8e95);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Patrick Hand", cursive;
+  /* color: #f5e3e5; */
+  color: #222139;
+}
+
+.quote-box {
+  /* background: #7b8f93; */
+  background: #ffbc99;
+  /* background: #FCE1C3; */
+  padding: 40px;
+  width: 800px;
+  position: absolute;
+  justify-content: center;
+  text-align: center;
+  border-radius: 20px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 10px;
+}
+
+h1 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+h1::after {
+  content: "";
+  width: 75px;
+  height: 3px;
+  border-radius: 5px;
+  background-color: #fce1c3;
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+.quote-box blockquote {
+  font-size: 25px;
+  min-height: 110px;
+}
+
+.quote-box blockquote,
+.quote-box blockquote {
+  content: " ";
+}
+
+.quote-box span {
+  display: flex;
+  margin-top: 10px;
+  float: right;
+  position: relative;
+}
+
+.quote-box span::before {
+  content: " ";
+  width: 20px;
+  height: 5px;
+  position: absolute;
+  background-color: #222139;
+  top: 50%;
+  left: -30px;
+}
+
+.quote-box div {
+  width: 100%;
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+button {
+  padding: 5px;
+  font-size: 15px;
+  color:#222139;
+  background: #fce1c3;
+  border: 1px solid;
+  border-radius: 20px;
+  width: 150px;
+  height: 50px;
+  margin: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+button img{
+  height: 30px;
+  width: 30px;
+  margin-right: 10px;
+}
